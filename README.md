@@ -1,6 +1,6 @@
-# 🚀 Data Engineering ETL Pipeline Project
+#  Data Engineering ETL Pipeline Project
 
-## 📌 Overview
+##  Overview
 
 This project demonstrates a production-style ETL (Extract, Transform, Load) pipeline built using Python and MySQL.
 
@@ -8,7 +8,7 @@ The pipeline extracts data from a public API, transforms nested JSON into a stru
 
 ---
 
-## 🏗️ Architecture
+##  Architecture
 
 ```
 API → Extract → Transform → Load → MySQL  
@@ -17,7 +17,7 @@ API → Extract → Transform → Load → MySQL
 
 ---
 
-## ⚙️ Tech Stack
+##  Tech Stack
 
 * Python
 * Pandas
@@ -28,7 +28,7 @@ API → Extract → Transform → Load → MySQL
 
 ---
 
-## 🔄 ETL Flow
+##  ETL Flow
 
 ### 🔹 Extract
 
@@ -78,7 +78,7 @@ food-delivery-pipeline/
 
 ---
 
-## ▶️ How to Run
+##  How to Run
 
 ```bash
 pip install -r requirements.txt
@@ -87,7 +87,7 @@ python main.py
 
 ---
 
-## 🧠 Key Features
+##  Key Features
 
 * Modular ETL architecture (Extract, Transform, Load separation)
 * Handles nested JSON data
@@ -97,7 +97,7 @@ python main.py
 
 ---
 
-## 📊 Sample Output
+##  Sample Output
 
 Data loaded into MySQL with columns:
 
@@ -109,7 +109,7 @@ Data loaded into MySQL with columns:
 
 ---
 
-## 🎯 Learnings
+##  Learnings
 
 * API data extraction using Python
 * Data cleaning & transformation using Pandas
@@ -119,7 +119,7 @@ Data loaded into MySQL with columns:
 
 ---
 
-## 🚀 Future Improvements
+##  Future Improvements
 
 * Workflow scheduling (Airflow / Cron)
 * Docker containerization
